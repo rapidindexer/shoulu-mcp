@@ -1,5 +1,7 @@
 # Shoulu MCP Server — Google Indexing & Technical SEO Diagnostics
 
+[![Shoulu MCP connector](https://glama.ai/mcp/connectors/co.shoulu/shoulu/badges/score.svg)](https://glama.ai/mcp/connectors/co.shoulu/shoulu)
+
 Official zero-authentication **Streamable HTTP MCP server** for [Shoulu](https://shoulu.co) (`https://api.shoulu.co/mcp`).
 
 Run RFC 9309 `robots.txt` tests (for `Googlebot`, `GPTBot`, `OAI-SearchBot`, `ClaudeBot`, `PerplexityBot`), inspect live page indexability (`HTTP status`, redirect chain, `meta robots`, `X-Robots-Tag`, canonical URL), extract XML sitemaps, estimate Google fast indexing costs, compare 10 indexing methods, and pull ready-to-paste integration blueprints directly inside Claude Code, Cursor, Windsurf, VS Code, or any MCP-compatible AI agent.
