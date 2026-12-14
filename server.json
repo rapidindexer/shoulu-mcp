@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "co.shoulu/shoulu",
+  "title": "Shoulu Google Indexing & Technical SEO",
+  "description": "Zero-auth technical SEO diagnostics (robots.txt, indexability, sitemaps) and Google indexing guides.",
+  "version": "2.0.0",
+  "websiteUrl": "https://shoulu.co/ai",
+  "repository": {
+    "url": "https://github.com/rapidindexer/shoulu-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://shoulu.co/icon.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.shoulu.co/mcp"
+    }
+  ]
+}
