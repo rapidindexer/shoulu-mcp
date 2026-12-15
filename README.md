@@ -1,5 +1,7 @@
 # Shoulu MCP Server — Google Indexing & Technical SEO Diagnostics
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rapidindexer-shoulu-mcp-3010cadc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rapidindexer-shoulu-mcp-3010cadc)
+
 [![Shoulu MCP connector](https://glama.ai/mcp/connectors/co.shoulu/shoulu/badges/score.svg)](https://glama.ai/mcp/connectors/co.shoulu/shoulu)
 
 Official zero-authentication **Streamable HTTP MCP server** for [Shoulu](https://shoulu.co) (`https://api.shoulu.co/mcp`).
